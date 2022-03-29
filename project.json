@@ -5,7 +5,7 @@
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
   "system": {
-    "name": "Surfer/test",
+    "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
   "version": "0.0.1",
